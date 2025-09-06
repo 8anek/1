@@ -1,0 +1,778 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedModList>
+	<meta>
+		<gameVersion>1.6.4566 rev607</gameVersion>
+		<modIds>
+			<li>brrainz.harmony</li>
+			<li>ludeon.rimworld</li>
+			<li>ludeon.rimworld.royalty</li>
+			<li>ludeon.rimworld.ideology</li>
+			<li>vanillaexpanded.vieat</li>
+			<li>ludeon.rimworld.biotech</li>
+			<li>ludeon.rimworld.anomaly</li>
+			<li>ludeon.rimworld.odyssey</li>
+			<li>vanillaexpanded.backgrounds</li>
+			<li>oskarpotocki.vanillafactionsexpanded.core</li>
+			<li>oskarpotocki.vfe.empire</li>
+			<li>vanillaexpanded.achievements</li>
+			<li>vanillaexpanded.vcef</li>
+			<li>vanillaracesexpanded.android</li>
+			<li>oskarpotocki.vfe.tribals</li>
+			<li>unlimitedhugs.hugslib</li>
+			<li>oskarpotocki.vfe.deserters</li>
+			<li>oskarpotocki.vfe.classical</li>
+			<li>vanillaexpanded.vwenl</li>
+			<li>void.charactereditor</li>
+			<li>jaxe.rimhud</li>
+			<li>kamikadza13.rimhud</li>
+			<li>vanillaexpanded.vwetb</li>
+			<li>am.rus.vwe</li>
+			<li>vanillaexpanded.vfepower</li>
+			<li>vanillaexpanded.vchemfuele</li>
+			<li>vanillaexpanded.vanillabackstoriesexpanded</li>
+			<li>vanillaexpanded.vhe</li>
+			<li>vanillaexpanded.vplantse</li>
+			<li>vanillaexpanded.vplantsemore</li>
+			<li>vanillaexpanded.vpsycastse_steam</li>
+			<li>vanillaexpanded.vpe.hemosage</li>
+			<li>vanillaexpanded.vpe.puppeteer</li>
+			<li>vanillaracesexpanded.archon</li>
+			<li>vanillaracesexpanded.fungoid</li>
+			<li>vanillaracesexpanded.highmate</li>
+			<li>vanillaracesexpanded.lycanthrope</li>
+			<li>vanillaracesexpanded.pigskin</li>
+			<li>vanillaracesexpanded.waster</li>
+			<li>vanillaexpanded.vanillatradingexpanded</li>
+			<li>smashphil.vehicleframework</li>
+			<li>oskarpotocki.vanillavehiclesexpanded</li>
+			<li>oskarpotocki.vanillavehiclesexpandedtier3</li>
+			<li>xenomorphchyma.vverussian</li>
+			<li>pb3n.simplewarrants</li>
+			<li>oskarpotocki.vanillavehiclesexpandedupgrades</li>
+			<li>vanillaexpanded.vwe</li>
+			<li>vanillaexpanded.vwehw</li>
+			<li>vanillaexpanded.vwec</li>
+			<li>oskarpotocki.vanillafactionsexpanded.settlersmodule</li>
+			<li>vanillaexpanded.vweft</li>
+			<li>m00nl1ght.geologicallandforms</li>
+			<li>xmb.ancienturbanruins.mo</li>
+			<li>cheesex.ancienturbanruins.ru</li>
+			<li>telardo.dragselect</li>
+			<li>dubwise.dubsmintmenus</li>
+			<li>nals.facialanimation</li>
+			<li>erdelf.humanoidalienraces</li>
+			<li>hentailoliteam.axolotl</li>
+			<li>hentailoliteam.axolotl.fa</li>
+			<li>hentailoliteam.axolotl.factionexpand</li>
+			<li>vanillaexpanded.vgeneticse</li>
+			<li>vanillaexpanded.vcooke</li>
+			<li>vanillaexpanded.vcookestews</li>
+			<li>jelheb.rusticmealretexture</li>
+			<li>jaxe.bubbles</li>
+			<li>vanillaexpanded.temperature</li>
+			<li>mlie.xndprofitableweapons</li>
+			<li>loopus.primhairs</li>
+			<li>vanillaexpanded.vappe</li>
+			<li>vanillaexpanded.varme</li>
+			<li>oskarpotocki.vfe.insectoid2</li>
+			<li>oskarpotocki.vfe.pirates</li>
+			<li>vanillaracesexpanded.insector</li>
+			<li>vanillaexpanded.vfecore</li>
+			<li>vanillaexpanded.vbrewe</li>
+			<li>vanillaexpanded.vbrewecandt</li>
+			<li>vanillaexpanded.vwems</li>
+			<li>vanillaexpanded.vanillaanimalsexpanded</li>
+			<li>vanillaexpanded.vaeendandext</li>
+			<li>vanillaexpanded.vaeroy</li>
+			<li>vanillaexpanded.vaewaste</li>
+			<li>vanillaexpanded.vanomalyeinsanity</li>
+			<li>vanillaexpanded.vaeaccessories</li>
+			<li>vanillaexpanded.vanillaaspirationsexpanded</li>
+			<li>vanillaexpanded.vbookse</li>
+			<li>vanillaexpanded.vee_steam</li>
+			<li>vanillaexpanded.vcefaddon</li>
+			<li>vanillaexpanded.vfearchitect</li>
+			<li>vanillaexpanded.vfepropsanddecor</li>
+			<li>vanillaexpanded.vgeneticsemorelabstuff</li>
+			<li>vanillaexpanded.helixiengas</li>
+			<li>vanillaexpanded.viehar</li>
+			<li>vanillaexpanded.vmemese</li>
+			<li>vanillaexpanded.ideo.sophianstyle</li>
+			<li>vanillaexpanded.viesas</li>
+			<li>vanillaexpanded.vnutriente</li>
+			<li>vanillaexpanded.outposts</li>
+			<li>vanillaexpanded.vpersonaweaponse</li>
+			<li>vanillaexpanded.vplantsemushrooms</li>
+			<li>vanillaracesexpanded.customicons</li>
+			<li>vanillaracesexpanded.genie</li>
+			<li>vanillaracesexpanded.hussar</li>
+			<li>vanillaracesexpanded.phytokin</li>
+			<li>vanillaracesexpanded.sanguophage</li>
+			<li>vanillaracesexpanded.saurid</li>
+			<li>vanillaexpanded.recycling</li>
+			<li>vanillaexpanded.vfeart</li>
+			<li>vanillaexpanded.vfefarming</li>
+			<li>vanillaexpanded.vfemedical</li>
+			<li>vanillaexpanded.vfeproduction</li>
+			<li>ow.ru.furniture</li>
+			<li>vanillaexpanded.ideo.relicsandartifacts_steam</li>
+			<li>vanillaquestsexpanded.deadlife</li>
+			<li>vanillaquestsexpanded.generator</li>
+			<li>vre.grimcheese.vanillaquestsexpanded.generator</li>
+			<li>ow.ru.android</li>
+			<li>ow.ru.archon</li>
+			<li>ow.ru.genie</li>
+			<li>mewn.ru.vanillaracesexpanded.highmate</li>
+			<li>vre.grimcheese.vanillaracesexpanded.insector</li>
+			<li>ow.ru.phytokin</li>
+			<li>mewn.rus.vanillaracesexpanded.pigskin</li>
+			<li>mewn.ru.vanillaracesexpanded.sanguophage</li>
+			<li>ow.ru.waster</li>
+			<li>vanillaexpanded.skills</li>
+			<li>vanillaexpanded.vanillasocialinteractionsexpanded</li>
+			<li>vanillaexpanded.vanillafoodvarietyexpanded</li>
+			<li>ow.ru.vanillafoodvarietyexpanded</li>
+			<li>mewn.rus.vfe.tribals</li>
+			<li>ow.ru.settlers</li>
+			<li>vre.grimcheese.insectoid2</li>
+			<li>mewn.ru.empire</li>
+			<li>mewn.ru.deserters</li>
+			<li>vanillaexpanded.vtexe.facialanims</li>
+			<li>vanillaexpanded.vanillatraitsexpanded</li>
+			<li>xenomorphchyma.vvet3russian</li>
+			<li>oels.vehiclemapframework</li>
+			<li>lee.theforce.psycast</li>
+			<li>torann.rimwar</li>
+			<li>ru.rimwar.ru</li>
+			<li>ow.ru.psy</li>
+			<li>peppsen.pmusic</li>
+			<li>mastertea.randomplus_steam</li>
+			<li>arandomkiwi.raidsforme_steam</li>
+			<li>ogliss.thewhitecrayon.quarry_steam</li>
+			<li>ow.ru.insanity</li>
+			<li>mo.technicalmapvehicles</li>
+			<li>steve.betterquestrewards_steam</li>
+			<li>vanillaquestsexpanded.cryptoforge</li>
+			<li>kkrll56.translations.vanillaquestsexpanded.cryptoforge</li>
+			<li>xenomorphchyma.vanillaquestsexpanded.deadlife</li>
+		</modIds>
+		<modSteamIds>
+			<li>0</li>
+			<li>0</li>
+			<li>1149640</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+		</modSteamIds>
+		<modNames>
+			<li>Harmony</li>
+			<li>Core</li>
+			<li>Royalty</li>
+			<li>Ideology</li>
+			<li>Vanilla Ideology Expanded - Anima Theme</li>
+			<li>Biotech</li>
+			<li>Anomaly</li>
+			<li>Odyssey</li>
+			<li>Vanilla Backgrounds Expanded</li>
+			<li>Vanilla Expanded Framework</li>
+			<li>Vanilla Factions Expanded - Empire</li>
+			<li>Vanilla Achievements Expanded</li>
+			<li>Vanilla Fishing Expanded</li>
+			<li>Vanilla Races Expanded - Android</li>
+			<li>Vanilla Factions Expanded - Tribals</li>
+			<li>HugsLib</li>
+			<li>Vanilla Factions Expanded - Deserters</li>
+			<li>Vanilla Factions Expanded - Classical</li>
+			<li>Vanilla Weapons Expanded - Non-Lethal</li>
+			<li>Character Editor</li>
+			<li>RimHUD</li>
+			<li>RimHUD rus</li>
+			<li>Vanilla Weapons Expanded - Tribal</li>
+			<li>Rus Vanilla Weapons Expanded</li>
+			<li>Vanilla Furniture Expanded - Power</li>
+			<li>Vanilla Chemfuel Expanded</li>
+			<li>Vanilla Backstories Expanded</li>
+			<li>Vanilla Hair Expanded</li>
+			<li>Vanilla Plants Expanded</li>
+			<li>Vanilla Plants Expanded - More Plants</li>
+			<li>Vanilla Psycasts Expanded</li>
+			<li>Vanilla Psycasts Expanded - Hemosage</li>
+			<li>Vanilla Psycasts Expanded - Puppeteer</li>
+			<li>Vanilla Races Expanded - Archon</li>
+			<li>Vanilla Races Expanded - Fungoid</li>
+			<li>Vanilla Races Expanded - Highmate</li>
+			<li>Vanilla Races Expanded - Lycanthrope</li>
+			<li>Vanilla Races Expanded - Pigskin</li>
+			<li>Vanilla Races Expanded - Waster</li>
+			<li>Vanilla Trading Expanded</li>
+			<li>Vehicle Framework</li>
+			<li>Vanilla Vehicles Expanded</li>
+			<li>Vanilla Vehicles Expanded - Tier 3</li>
+			<li>Vanilla Vehicles Expanded Russian</li>
+			<li>Simple Warrants</li>
+			<li>Vanilla Vehicles Expanded - Upgrades</li>
+			<li>Vanilla Weapons Expanded</li>
+			<li>Vanilla Weapons Expanded - Heavy Weapons</li>
+			<li>Vanilla Weapons Expanded - Coilguns</li>
+			<li>Vanilla Factions Expanded - Settlers</li>
+			<li>Vanilla Weapons Expanded - Frontier</li>
+			<li>Geological Landforms</li>
+			<li>Ancient urban ruins</li>
+			<li>Ancient urban ruins - Russian Translation</li>
+			<li>DragSelect</li>
+			<li>Dubs Mint Menus</li>
+			<li>[NL] Facial Animation - WIP</li>
+			<li>Humanoid Alien Races</li>
+			<li>MoeLotl Race</li>
+			<li>MoeLotl Facial Animation</li>
+			<li>MoeLotl Faction Expand</li>
+			<li>Vanilla Genetics Expanded</li>
+			<li>Vanilla Cooking Expanded</li>
+			<li>Vanilla Cooking Expanded - Stews</li>
+			<li>Rustic Meal Retexture</li>
+			<li>Interaction Bubbles</li>
+			<li>Vanilla Temperature Expanded</li>
+			<li>[XND] Profitable Weapons (Continued)</li>
+			<li>Prim's Hair</li>
+			<li>Vanilla Apparel Expanded</li>
+			<li>Vanilla Armour Expanded</li>
+			<li>Vanilla Factions Expanded - Insectoids 2</li>
+			<li>Vanilla Factions Expanded - Pirates</li>
+			<li>Vanilla Races Expanded - Insector</li>
+			<li>Vanilla Furniture Expanded</li>
+			<li>Vanilla Brewing Expanded</li>
+			<li>Vanilla Brewing Expanded - Coffees and Teas</li>
+			<li>Vanilla Weapons Expanded - Makeshift</li>
+			<li>Vanilla Animals Expanded</li>
+			<li>Vanilla Animals Expanded — Endangered</li>
+			<li>Vanilla Animals Expanded — Royal Animals</li>
+			<li>Vanilla Animals Expanded — Waste Animals</li>
+			<li>Vanilla Anomaly Expanded - Insanity</li>
+			<li>Vanilla Apparel Expanded — Accessories</li>
+			<li>Vanilla Aspirations Expanded</li>
+			<li>Vanilla Books Expanded</li>
+			<li>Vanilla Events Expanded</li>
+			<li>Vanilla Fishing Expanded - Fishing Treasures AddOn</li>
+			<li>Vanilla Furniture Expanded - Architect</li>
+			<li>Vanilla Furniture Expanded - Props and Decor</li>
+			<li>Vanilla Genetics Expanded - More Lab Stuff</li>
+			<li>Vanilla Helixien Gas Expanded</li>
+			<li>Vanilla Ideology Expanded - Hats and Rags</li>
+			<li>Vanilla Ideology Expanded - Memes and Structures</li>
+			<li>Vanilla Ideology Expanded - Sophian Style</li>
+			<li>Vanilla Ideology Expanded - Splits and Schisms</li>
+			<li>Vanilla Nutrient Paste Expanded</li>
+			<li>Vanilla Outposts Expanded</li>
+			<li>Vanilla Persona Weapons Expanded</li>
+			<li>Vanilla Plants Expanded - Mushrooms</li>
+			<li>Vanilla Races Expanded - Custom Icons</li>
+			<li>Vanilla Races Expanded - Genie</li>
+			<li>Vanilla Races Expanded - Hussar</li>
+			<li>Vanilla Races Expanded - Phytokin</li>
+			<li>Vanilla Races Expanded - Sanguophage</li>
+			<li>Vanilla Races Expanded - Saurid</li>
+			<li>Vanilla Recycling Expanded</li>
+			<li>Vanilla Furniture Expanded - Art</li>
+			<li>Vanilla Furniture Expanded - Farming</li>
+			<li>Vanilla Furniture Expanded - Medical Module</li>
+			<li>Vanilla Furniture Expanded - Production</li>
+			<li>Vanilla Furniture Expanded Russian Language Pack</li>
+			<li>Vanilla Ideology Expanded - Relics and Artifacts</li>
+			<li>Vanilla Quests Expanded - Deadlife</li>
+			<li>Vanilla Quests Expanded - The Generator</li>
+			<li>Vanilla Quests Expanded - The Generator Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Android Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Archon Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Genie Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Highmate Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Insector Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Phytokin Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Pigskin Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Sanguophage Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Waster Russian Language Pack</li>
+			<li>Vanilla Skills Expanded</li>
+			<li>Vanilla Social Interactions Expanded</li>
+			<li>Vanilla Food Variety Expanded</li>
+			<li>Vanilla Food Variety Expanded Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Tribals Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Settlers Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Insectoids 2 Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Empire Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Deserters Russian Language Pack</li>
+			<li>Vanilla Textures Expanded - [NL] Facial Animation</li>
+			<li>Vanilla Traits Expanded</li>
+			<li>Vanilla Vehicles Expanded - Tier 3 Russian</li>
+			<li>Vehicle Map Framework</li>
+			<li>Star Wars : The Force-Psycast</li>
+			<li>Rim War</li>
+			<li>Rim War it pr ge fr sp jp th ua ru</li>
+			<li>Vanilla Psycasts Expanded Russian Language Pack</li>
+			<li>P-Music</li>
+			<li>RandomPlus</li>
+			<li>Raids For Me</li>
+			<li>Quarry</li>
+			<li>Vanilla Anomaly Expanded - Insanity Russian Language Pack</li>
+			<li>Technical map Vehicles</li>
+			<li>Better Quest Rewards</li>
+			<li>Vanilla Quests Expanded - Cryptoforge</li>
+			<li>Vanilla Quests Expanded - Cryptoforge[RU]</li>
+			<li>Vanilla Quests Expanded - Deadlife Russian</li>
+		</modNames>
+	</meta>
+	<modList>
+		<ids>
+			<li>brrainz.harmony</li>
+			<li>ludeon.rimworld</li>
+			<li>ludeon.rimworld.royalty</li>
+			<li>ludeon.rimworld.ideology</li>
+			<li>ludeon.rimworld.biotech</li>
+			<li>ludeon.rimworld.anomaly</li>
+			<li>ludeon.rimworld.odyssey</li>
+			<li>vanillaexpanded.vieat</li>
+			<li>vanillaexpanded.backgrounds</li>
+			<li>oskarpotocki.vanillafactionsexpanded.core</li>
+			<li>oskarpotocki.vfe.empire</li>
+			<li>vanillaexpanded.achievements</li>
+			<li>vanillaexpanded.vcef</li>
+			<li>vanillaracesexpanded.android</li>
+			<li>oskarpotocki.vfe.tribals</li>
+			<li>unlimitedhugs.hugslib</li>
+			<li>oskarpotocki.vfe.deserters</li>
+			<li>oskarpotocki.vfe.classical</li>
+			<li>vanillaexpanded.vwenl</li>
+			<li>void.charactereditor</li>
+			<li>jaxe.rimhud</li>
+			<li>kamikadza13.rimhud</li>
+			<li>vanillaexpanded.vwetb</li>
+			<li>am.rus.vwe</li>
+			<li>vanillaexpanded.vfepower</li>
+			<li>vanillaexpanded.vchemfuele</li>
+			<li>vanillaexpanded.vanillabackstoriesexpanded</li>
+			<li>vanillaexpanded.vhe</li>
+			<li>vanillaexpanded.vplantse</li>
+			<li>vanillaexpanded.vplantsemore</li>
+			<li>vanillaexpanded.vpsycastse_steam</li>
+			<li>vanillaexpanded.vpe.hemosage</li>
+			<li>vanillaexpanded.vpe.puppeteer</li>
+			<li>vanillaracesexpanded.archon</li>
+			<li>vanillaracesexpanded.fungoid</li>
+			<li>vanillaracesexpanded.highmate</li>
+			<li>vanillaracesexpanded.lycanthrope</li>
+			<li>vanillaracesexpanded.pigskin</li>
+			<li>vanillaracesexpanded.waster</li>
+			<li>vanillaexpanded.vanillatradingexpanded</li>
+			<li>smashphil.vehicleframework</li>
+			<li>oskarpotocki.vanillavehiclesexpanded</li>
+			<li>oskarpotocki.vanillavehiclesexpandedtier3</li>
+			<li>xenomorphchyma.vverussian</li>
+			<li>pb3n.simplewarrants</li>
+			<li>oskarpotocki.vanillavehiclesexpandedupgrades</li>
+			<li>vanillaexpanded.vwe</li>
+			<li>vanillaexpanded.vwehw</li>
+			<li>vanillaexpanded.vwec</li>
+			<li>oskarpotocki.vanillafactionsexpanded.settlersmodule</li>
+			<li>vanillaexpanded.vweft</li>
+			<li>m00nl1ght.geologicallandforms</li>
+			<li>xmb.ancienturbanruins.mo</li>
+			<li>cheesex.ancienturbanruins.ru</li>
+			<li>telardo.dragselect</li>
+			<li>dubwise.dubsmintmenus</li>
+			<li>nals.facialanimation</li>
+			<li>erdelf.humanoidalienraces</li>
+			<li>hentailoliteam.axolotl</li>
+			<li>hentailoliteam.axolotl.fa</li>
+			<li>hentailoliteam.axolotl.factionexpand</li>
+			<li>vanillaexpanded.vgeneticse</li>
+			<li>vanillaexpanded.vcooke</li>
+			<li>vanillaexpanded.vcookestews</li>
+			<li>jelheb.rusticmealretexture</li>
+			<li>jaxe.bubbles</li>
+			<li>vanillaexpanded.temperature</li>
+			<li>mlie.xndprofitableweapons</li>
+			<li>loopus.primhairs</li>
+			<li>vanillaexpanded.vappe</li>
+			<li>vanillaexpanded.varme</li>
+			<li>oskarpotocki.vfe.insectoid2</li>
+			<li>oskarpotocki.vfe.pirates</li>
+			<li>vanillaracesexpanded.insector</li>
+			<li>vanillaexpanded.vfecore</li>
+			<li>vanillaexpanded.vbrewe</li>
+			<li>vanillaexpanded.vbrewecandt</li>
+			<li>vanillaexpanded.vwems</li>
+			<li>vanillaexpanded.vanillaanimalsexpanded</li>
+			<li>vanillaexpanded.vaeendandext</li>
+			<li>vanillaexpanded.vaeroy</li>
+			<li>vanillaexpanded.vaewaste</li>
+			<li>vanillaexpanded.vanomalyeinsanity</li>
+			<li>vanillaexpanded.vaeaccessories</li>
+			<li>vanillaexpanded.vanillaaspirationsexpanded</li>
+			<li>vanillaexpanded.vbookse</li>
+			<li>vanillaexpanded.vee_steam</li>
+			<li>vanillaexpanded.vcefaddon</li>
+			<li>vanillaexpanded.vfearchitect</li>
+			<li>vanillaexpanded.vfepropsanddecor</li>
+			<li>vanillaexpanded.vgeneticsemorelabstuff</li>
+			<li>vanillaexpanded.helixiengas</li>
+			<li>vanillaexpanded.viehar</li>
+			<li>vanillaexpanded.vmemese</li>
+			<li>vanillaexpanded.ideo.sophianstyle</li>
+			<li>vanillaexpanded.viesas</li>
+			<li>vanillaexpanded.vnutriente</li>
+			<li>vanillaexpanded.outposts</li>
+			<li>vanillaexpanded.vpersonaweaponse</li>
+			<li>vanillaexpanded.vplantsemushrooms</li>
+			<li>vanillaracesexpanded.customicons</li>
+			<li>vanillaracesexpanded.genie</li>
+			<li>vanillaracesexpanded.hussar</li>
+			<li>vanillaracesexpanded.phytokin</li>
+			<li>vanillaracesexpanded.sanguophage</li>
+			<li>vanillaracesexpanded.saurid</li>
+			<li>vanillaexpanded.recycling</li>
+			<li>vanillaexpanded.vfeart</li>
+			<li>vanillaexpanded.vfefarming</li>
+			<li>vanillaexpanded.vfemedical</li>
+			<li>vanillaexpanded.vfeproduction</li>
+			<li>ow.ru.furniture</li>
+			<li>vanillaexpanded.ideo.relicsandartifacts_steam</li>
+			<li>vanillaquestsexpanded.deadlife</li>
+			<li>vanillaquestsexpanded.generator</li>
+			<li>vre.grimcheese.vanillaquestsexpanded.generator</li>
+			<li>ow.ru.android</li>
+			<li>ow.ru.archon</li>
+			<li>ow.ru.genie</li>
+			<li>mewn.ru.vanillaracesexpanded.highmate</li>
+			<li>vre.grimcheese.vanillaracesexpanded.insector</li>
+			<li>ow.ru.phytokin</li>
+			<li>mewn.rus.vanillaracesexpanded.pigskin</li>
+			<li>mewn.ru.vanillaracesexpanded.sanguophage</li>
+			<li>ow.ru.waster</li>
+			<li>vanillaexpanded.skills</li>
+			<li>vanillaexpanded.vanillasocialinteractionsexpanded</li>
+			<li>vanillaexpanded.vanillafoodvarietyexpanded</li>
+			<li>ow.ru.vanillafoodvarietyexpanded</li>
+			<li>mewn.rus.vfe.tribals</li>
+			<li>ow.ru.settlers</li>
+			<li>vre.grimcheese.insectoid2</li>
+			<li>mewn.ru.empire</li>
+			<li>mewn.ru.deserters</li>
+			<li>vanillaexpanded.vtexe.facialanims</li>
+			<li>vanillaexpanded.vanillatraitsexpanded</li>
+			<li>xenomorphchyma.vvet3russian</li>
+			<li>oels.vehiclemapframework</li>
+			<li>lee.theforce.psycast</li>
+			<li>torann.rimwar</li>
+			<li>ru.rimwar.ru</li>
+			<li>ow.ru.psy</li>
+			<li>peppsen.pmusic</li>
+			<li>mastertea.randomplus_steam</li>
+			<li>arandomkiwi.raidsforme_steam</li>
+			<li>ogliss.thewhitecrayon.quarry_steam</li>
+			<li>ow.ru.insanity</li>
+			<li>mo.technicalmapvehicles</li>
+			<li>steve.betterquestrewards_steam</li>
+			<li>vanillaquestsexpanded.cryptoforge</li>
+			<li>kkrll56.translations.vanillaquestsexpanded.cryptoforge</li>
+			<li>xenomorphchyma.vanillaquestsexpanded.deadlife</li>
+		</ids>
+		<names>
+			<li>Harmony</li>
+			<li>Core</li>
+			<li>Royalty</li>
+			<li>Ideology</li>
+			<li>Biotech</li>
+			<li>Anomaly</li>
+			<li>Odyssey</li>
+			<li>Vanilla Ideology Expanded - Anima Theme</li>
+			<li>Vanilla Backgrounds Expanded</li>
+			<li>Vanilla Expanded Framework</li>
+			<li>Vanilla Factions Expanded - Empire</li>
+			<li>Vanilla Achievements Expanded</li>
+			<li>Vanilla Fishing Expanded</li>
+			<li>Vanilla Races Expanded - Android</li>
+			<li>Vanilla Factions Expanded - Tribals</li>
+			<li>HugsLib</li>
+			<li>Vanilla Factions Expanded - Deserters</li>
+			<li>Vanilla Factions Expanded - Classical</li>
+			<li>Vanilla Weapons Expanded - Non-Lethal</li>
+			<li>Character Editor</li>
+			<li>RimHUD</li>
+			<li>RimHUD rus</li>
+			<li>Vanilla Weapons Expanded - Tribal</li>
+			<li>Rus Vanilla Weapons Expanded</li>
+			<li>Vanilla Furniture Expanded - Power</li>
+			<li>Vanilla Chemfuel Expanded</li>
+			<li>Vanilla Backstories Expanded</li>
+			<li>Vanilla Hair Expanded</li>
+			<li>Vanilla Plants Expanded</li>
+			<li>Vanilla Plants Expanded - More Plants</li>
+			<li>Vanilla Psycasts Expanded</li>
+			<li>Vanilla Psycasts Expanded - Hemosage</li>
+			<li>Vanilla Psycasts Expanded - Puppeteer</li>
+			<li>Vanilla Races Expanded - Archon</li>
+			<li>Vanilla Races Expanded - Fungoid</li>
+			<li>Vanilla Races Expanded - Highmate</li>
+			<li>Vanilla Races Expanded - Lycanthrope</li>
+			<li>Vanilla Races Expanded - Pigskin</li>
+			<li>Vanilla Races Expanded - Waster</li>
+			<li>Vanilla Trading Expanded</li>
+			<li>Vehicle Framework</li>
+			<li>Vanilla Vehicles Expanded</li>
+			<li>Vanilla Vehicles Expanded - Tier 3</li>
+			<li>Vanilla Vehicles Expanded Russian</li>
+			<li>Simple Warrants</li>
+			<li>Vanilla Vehicles Expanded - Upgrades</li>
+			<li>Vanilla Weapons Expanded</li>
+			<li>Vanilla Weapons Expanded - Heavy Weapons</li>
+			<li>Vanilla Weapons Expanded - Coilguns</li>
+			<li>Vanilla Factions Expanded - Settlers</li>
+			<li>Vanilla Weapons Expanded - Frontier</li>
+			<li>Geological Landforms</li>
+			<li>Ancient urban ruins</li>
+			<li>Ancient urban ruins - Russian Translation</li>
+			<li>DragSelect</li>
+			<li>Dubs Mint Menus</li>
+			<li>[NL] Facial Animation - WIP</li>
+			<li>Humanoid Alien Races</li>
+			<li>MoeLotl Race</li>
+			<li>MoeLotl Facial Animation</li>
+			<li>MoeLotl Faction Expand</li>
+			<li>Vanilla Genetics Expanded</li>
+			<li>Vanilla Cooking Expanded</li>
+			<li>Vanilla Cooking Expanded - Stews</li>
+			<li>Rustic Meal Retexture</li>
+			<li>Interaction Bubbles</li>
+			<li>Vanilla Temperature Expanded</li>
+			<li>[XND] Profitable Weapons (Continued)</li>
+			<li>Prim's Hair</li>
+			<li>Vanilla Apparel Expanded</li>
+			<li>Vanilla Armour Expanded</li>
+			<li>Vanilla Factions Expanded - Insectoids 2</li>
+			<li>Vanilla Factions Expanded - Pirates</li>
+			<li>Vanilla Races Expanded - Insector</li>
+			<li>Vanilla Furniture Expanded</li>
+			<li>Vanilla Brewing Expanded</li>
+			<li>Vanilla Brewing Expanded - Coffees and Teas</li>
+			<li>Vanilla Weapons Expanded - Makeshift</li>
+			<li>Vanilla Animals Expanded</li>
+			<li>Vanilla Animals Expanded — Endangered</li>
+			<li>Vanilla Animals Expanded — Royal Animals</li>
+			<li>Vanilla Animals Expanded — Waste Animals</li>
+			<li>Vanilla Anomaly Expanded - Insanity</li>
+			<li>Vanilla Apparel Expanded — Accessories</li>
+			<li>Vanilla Aspirations Expanded</li>
+			<li>Vanilla Books Expanded</li>
+			<li>Vanilla Events Expanded</li>
+			<li>Vanilla Fishing Expanded - Fishing Treasures AddOn</li>
+			<li>Vanilla Furniture Expanded - Architect</li>
+			<li>Vanilla Furniture Expanded - Props and Decor</li>
+			<li>Vanilla Genetics Expanded - More Lab Stuff</li>
+			<li>Vanilla Helixien Gas Expanded</li>
+			<li>Vanilla Ideology Expanded - Hats and Rags</li>
+			<li>Vanilla Ideology Expanded - Memes and Structures</li>
+			<li>Vanilla Ideology Expanded - Sophian Style</li>
+			<li>Vanilla Ideology Expanded - Splits and Schisms</li>
+			<li>Vanilla Nutrient Paste Expanded</li>
+			<li>Vanilla Outposts Expanded</li>
+			<li>Vanilla Persona Weapons Expanded</li>
+			<li>Vanilla Plants Expanded - Mushrooms</li>
+			<li>Vanilla Races Expanded - Custom Icons</li>
+			<li>Vanilla Races Expanded - Genie</li>
+			<li>Vanilla Races Expanded - Hussar</li>
+			<li>Vanilla Races Expanded - Phytokin</li>
+			<li>Vanilla Races Expanded - Sanguophage</li>
+			<li>Vanilla Races Expanded - Saurid</li>
+			<li>Vanilla Recycling Expanded</li>
+			<li>Vanilla Furniture Expanded - Art</li>
+			<li>Vanilla Furniture Expanded - Farming</li>
+			<li>Vanilla Furniture Expanded - Medical Module</li>
+			<li>Vanilla Furniture Expanded - Production</li>
+			<li>Vanilla Furniture Expanded Russian Language Pack</li>
+			<li>Vanilla Ideology Expanded - Relics and Artifacts</li>
+			<li>Vanilla Quests Expanded - Deadlife</li>
+			<li>Vanilla Quests Expanded - The Generator</li>
+			<li>Vanilla Quests Expanded - The Generator Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Android Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Archon Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Genie Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Highmate Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Insector Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Phytokin Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Pigskin Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Sanguophage Russian Language Pack</li>
+			<li>Vanilla Races Expanded - Waster Russian Language Pack</li>
+			<li>Vanilla Skills Expanded</li>
+			<li>Vanilla Social Interactions Expanded</li>
+			<li>Vanilla Food Variety Expanded</li>
+			<li>Vanilla Food Variety Expanded Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Tribals Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Settlers Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Insectoids 2 Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Empire Russian Language Pack</li>
+			<li>Vanilla Factions Expanded - Deserters Russian Language Pack</li>
+			<li>Vanilla Textures Expanded - [NL] Facial Animation</li>
+			<li>Vanilla Traits Expanded</li>
+			<li>Vanilla Vehicles Expanded - Tier 3 Russian</li>
+			<li>Vehicle Map Framework</li>
+			<li>Star Wars : The Force-Psycast</li>
+			<li>Rim War</li>
+			<li>Rim War it pr ge fr sp jp th ua ru</li>
+			<li>Vanilla Psycasts Expanded Russian Language Pack</li>
+			<li>P-Music</li>
+			<li>RandomPlus</li>
+			<li>Raids For Me</li>
+			<li>Quarry</li>
+			<li>Vanilla Anomaly Expanded - Insanity Russian Language Pack</li>
+			<li>Technical map Vehicles</li>
+			<li>Better Quest Rewards</li>
+			<li>Vanilla Quests Expanded - Cryptoforge</li>
+			<li>Vanilla Quests Expanded - Cryptoforge[RU]</li>
+			<li>Vanilla Quests Expanded - Deadlife Russian</li>
+		</names>
+	</modList>
+</savedModList>
